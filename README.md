@@ -21,7 +21,7 @@ Given a 3D point cloud of inspection targets (`x, y, z`) representing building f
 ### Sets & Parameters
 * $V$: Set of all nodes ($|V| = N$), partitioned into candidate bases $B$ and target nodes $V \setminus B$.
 * $E$: Set of directed feasible edges $(i, j)$.
-* $K = \{0, \dots, \text{num\_trips}-1\}$: Set of candidate tours.
+* $K = \{0, \dots, K_{\max}-1\}$: Set of candidate tours.
 * $t_{ij}, e_{ij}$: Travel time $[\text{s}]$ and energy cost $[\text{J}]$ of edge $(i, j) \in E$.
 * $E_{\text{bat}}$: Battery energy capacity per tour $[\text{J}]$ ($1\text{ W}\cdot\text{h} = 3600\text{ J}$).
 * $U = 2|E|$: Flow coupling upper bound.
@@ -71,7 +71,7 @@ Subject to:
 ![Combined 3D Tours](tour_combined.png)
 
 ### Individual Tour Breakdown
-![Individual 3D Tours Grid](tours_grid.png)
+![Individual 3D Tours Grid](Figure_consistences_of_trip.png)
 
 
 ## Installation & Usage
@@ -94,4 +94,4 @@ Or specify a custom solver timeout ($\text{s}$):
 python main.py nodes.csv --time 300
 ```
 
-When prompted in the terminal, enter the desired per-tour battery capacity in $\text{W}\cdot\text{h}$ (e.g., `1` for Building 1 or `6` for Building 2).
+When prompted in the terminal, enter the desired per-tour battery capacity in $\text{W}\cdot\text{h}$ (e.g., `1` for nodes.csv for instance).
