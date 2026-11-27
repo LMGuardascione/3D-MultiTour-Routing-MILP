@@ -1,3 +1,10 @@
+
+Markdown
+## Authors
+
+* **Luigi Maria Guardascione** — [@LMGuardascione](https://github.com/LMGuardascione)
+* **Giada Gaudioso** — [@giada927](https://github.com/
+
 # 3D Multi-Tour Inspection Routing & Base Location Optimization (MILP)
 
 A Mixed-Integer Linear Programming (MILP) model in Python (`python-mip`) for solving 3D multi-tour UAV/robot inspection routing with joint charging/launch base selection and per-tour battery energy constraints.
