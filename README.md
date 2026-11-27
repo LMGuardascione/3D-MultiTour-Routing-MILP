@@ -3,7 +3,7 @@ Markdown
 ## Authors
 
 * **Luigi Maria Guardascione** — [@LMGuardascione](https://github.com/LMGuardascione)
-* **Giada Gaudioso** — [@giada927](https://github.com/
+* **Giada Gaudioso** — [@giada927](https://github.com/giada927)
 
 # 3D Multi-Tour Inspection Routing & Base Location Optimization (MILP)
 
